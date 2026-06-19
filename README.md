@@ -1,7 +1,7 @@
 # 🪐 root@developer:~# establishing uplink...
 
 <p align="left">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&pause=1000&color=06B6D4&center=false&vCenter=false&width=600&lines=>+System:+Online...;>+Locating+Node:+Indonesia;>+Automation_+%26+Network_Engineer;>+IT+Support+Specialist;>+Web+Developer" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&pause=900&color=06B6D4&center=false&vCenter=false&width=600&lines=>+System:+Online...;>+Locating+Node:+Indonesia;>+Automation_+%26+Network_Engineer;>+IT+Support+Specialist;>+Web+Developer" alt="Typing SVG" />
 </p>
 
 ---
@@ -43,10 +43,10 @@ Saya adalah seorang IT yang berfokus pada arsitektur infrastruktur jaringan, oto
 
 ---
 
-### 🏆 Achievement Nodes
+### 📈 Contribution Telemetry
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=stefanuswendisky-dev&theme=onedark&no-bg=true&no-frame=true&column=7" width="100%" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=stefanuswendisky-dev&theme=tokyonight&bg_color=1a1b26&hide_border=true" width="100%" />
 </p>
 
 ---
