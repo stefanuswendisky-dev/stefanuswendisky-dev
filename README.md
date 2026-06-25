@@ -33,7 +33,6 @@ Saya adalah seorang IT yang berfokus pada arsitektur infrastruktur jaringan, oto
 ### 📊 Matrix & Core Analytics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=stefanuswendisky-dev&show_icons=true&theme=tokyonight&count_private=true&hide_border=true" width="48%" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=stefanuswendisky-dev&layout=compact&theme=tokyonight&hide_border=true" width="48%" />
 </p>
 
